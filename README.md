@@ -1,0 +1,2 @@
+# BASE-DE-DATOS-SQLL-CICLO-3-2026
+Ejercicio Realizados por mi BASE DE DATOS SQLITO
