@@ -1,0 +1,763 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 511,
+    "database": 2,
+    "databaseName": "LigaDistritalFutbol",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03h2kbl30zzne342qx3ewspcn",
+      "03h2kcb3x69q0o96bjufy25fr",
+      "03h2kcm5umdw85f3ba6mxcsl0",
+      "03h2kdc1vt05ufgwsexn3ypsi",
+      "03h2keep7dishqcmjp5naj593",
+      "03h2kex5rknq42irj8lpz08oh",
+      "03h2kirck49il316xjkr6gs2k",
+      "03h2kjii52d9j5oyjdyx2phh5"
+    ],
+    "relationshipIds": [
+      "03h2kcp1epyzceec7wtuylu4c",
+      "03h2kcpf3bxr3f187ezt93l5m",
+      "03h2ke9ttxcsw8wfu0xhae077",
+      "03h2kf75zby1j5uku9dd6cgpw",
+      "03h2kfynczzipx71rfomrce8q",
+      "03h2kjguupipzyignfayp3a62",
+      "03h2kjhgfj59nrmq3xq7qwjkb",
+      "03h2kjtjeik4z6ki2jot5nebh",
+      "03h2kjx1yxchzs8vfsgcacxso"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "03h2kbl30zzne342qx3ewspcn": {
+        "id": "03h2kbl30zzne342qx3ewspcn",
+        "name": "Torneo",
+        "comment": "",
+        "columnIds": [
+          "03h2kbm74ik9xobgup7jog093",
+          "03h2kbpzrijd34a3h3gl38lub",
+          "03h2kbsgh8044wheqsxt688km",
+          "03h2kbv1lin4lanaim6r7yqxi",
+          "03h2kbwu11kyfutlhmarr34iu"
+        ],
+        "ui": {
+          "x": -92.6374,
+          "y": -626.5013,
+          "color": ""
+        }
+      },
+      "03h2kcb3x69q0o96bjufy25fr": {
+        "id": "03h2kcb3x69q0o96bjufy25fr",
+        "name": "Equipo",
+        "comment": "",
+        "columnIds": [
+          "03h2kcd7107dp83utkdf86ooi",
+          "03h2kcbxw4fvgrypgco92mhaa",
+          "03h2kcf4d6tig43evhgw4jwfe",
+          "03h2kcgtr6x2keca1omo6xbzz"
+        ],
+        "ui": {
+          "x": -530.5979022964391,
+          "y": -165.6462560540938,
+          "color": ""
+        }
+      },
+      "03h2kcm5umdw85f3ba6mxcsl0": {
+        "id": "03h2kcm5umdw85f3ba6mxcsl0",
+        "name": "Participacion",
+        "comment": "",
+        "columnIds": [
+          "03h2kcn8c9dlsbl20slleovz5",
+          "03h2kcp1ekdm9ue3bamb5qtzx",
+          "03h2kcpf3bxr3f187exe4efty",
+          "03h2kd9qnv6hn8dyuscty1wde"
+        ],
+        "ui": {
+          "x": -657.8786118188722,
+          "y": -621.2099284304925,
+          "color": ""
+        }
+      },
+      "03h2kdc1vt05ufgwsexn3ypsi": {
+        "id": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "Jugador",
+        "comment": "",
+        "columnIds": [
+          "03h2kddltjtfy1dplfbrdgw24",
+          "03h2ke9ttxcsw8wfu0voxyo5p",
+          "03h2kdewuhge92kmjfku7x6us",
+          "03h2kdg3tac9hxpcjwy1hyctf",
+          "03h2kdi1fnbxdjrymfw4dg97y",
+          "03h2kdjvftxhw32i18u4v6zvu",
+          "03h2kdleo23nyysksewdp74a0",
+          "03h2kdwqaq312ec3p0hnilwr9"
+        ],
+        "ui": {
+          "x": 71.2241,
+          "y": -216.6444,
+          "color": ""
+        }
+      },
+      "03h2keep7dishqcmjp5naj593": {
+        "id": "03h2keep7dishqcmjp5naj593",
+        "name": "Arbitro",
+        "comment": "",
+        "columnIds": [
+          "03h2kefi9yws3jxh45ooma7vh",
+          "03h2kehzv4g9xpi0c13dp8z4s",
+          "03h2keka8ohwh83zc2b52xwed",
+          "03h2kelp8usxr65kvrg5ubedi",
+          "03h2kemxfer7va0libhlqn3gh"
+        ],
+        "ui": {
+          "x": 1347.5263,
+          "y": -751.7215,
+          "color": ""
+        }
+      },
+      "03h2kex5rknq42irj8lpz08oh": {
+        "id": "03h2kex5rknq42irj8lpz08oh",
+        "name": "Partido",
+        "comment": "",
+        "columnIds": [
+          "03h2kf4tcnwye1abm5q6b5ueq",
+          "03h2kf75zby1j5uku9a92czym",
+          "03h2kfyncuiwiwqh5xgirpzis",
+          "03h2key30ei4zzk1f0az63fuw",
+          "03h2kez0ta0nef732ghc7hsx2",
+          "03h2kfo8dfpnhpyzlahio38h4",
+          "03h2kfr2xj8ul0d8rr3sq5ppa",
+          "03h2kgo4qmqwruzh9yw3m9vfw"
+        ],
+        "ui": {
+          "x": 510.8966,
+          "y": -742.9354,
+          "color": ""
+        }
+      },
+      "03h2kirck49il316xjkr6gs2k": {
+        "id": "03h2kirck49il316xjkr6gs2k",
+        "name": "Gol",
+        "comment": "",
+        "columnIds": [
+          "03h2kiyghstoejdf3q3cb523w",
+          "03h2kjguupipzyignf81sbs7w",
+          "03h2kjhgfj59nrmq3xnvr9b8z",
+          "03h2kizt6a0gdcdlfl2u8hvrk",
+          "03h2kjbsqzcmxmge1xh0rncjx"
+        ],
+        "ui": {
+          "x": 240.6776,
+          "y": -425.642,
+          "color": ""
+        }
+      },
+      "03h2kjii52d9j5oyjdyx2phh5": {
+        "id": "03h2kjii52d9j5oyjdyx2phh5",
+        "name": "Tarjeta",
+        "comment": "",
+        "columnIds": [
+          "03h2kjrhk3nup10132pg85ynb",
+          "03h2kjtjeik4z6ki2jmpo78a1",
+          "03h2kjx1yxchzs8vfsecb0foj",
+          "03h2kjj790xj6tjrjne4pd8kw",
+          "03h2kjl0qixvrvxt5vihvs3ya"
+        ],
+        "ui": {
+          "x": 1064.3618,
+          "y": -398.0103,
+          "color": ""
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h2kbm74ik9xobgup7jog093": {
+        "id": "03h2kbm74ik9xobgup7jog093",
+        "tableId": "03h2kbl30zzne342qx3ewspcn",
+        "name": "IdTorneo",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kbpzrijd34a3h3gl38lub": {
+        "id": "03h2kbpzrijd34a3h3gl38lub",
+        "tableId": "03h2kbl30zzne342qx3ewspcn",
+        "name": "Nombre",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kbsgh8044wheqsxt688km": {
+        "id": "03h2kbsgh8044wheqsxt688km",
+        "tableId": "03h2kbl30zzne342qx3ewspcn",
+        "name": "Anio",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kbv1lin4lanaim6r7yqxi": {
+        "id": "03h2kbv1lin4lanaim6r7yqxi",
+        "tableId": "03h2kbl30zzne342qx3ewspcn",
+        "name": "FechaInicio",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2kbwu11kyfutlhmarr34iu": {
+        "id": "03h2kbwu11kyfutlhmarr34iu",
+        "tableId": "03h2kbl30zzne342qx3ewspcn",
+        "name": "FechaFin",
+        "comment": "check(FechaInicio <FechaFin)",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2kcbxw4fvgrypgco92mhaa": {
+        "id": "03h2kcbxw4fvgrypgco92mhaa",
+        "tableId": "03h2kcb3x69q0o96bjufy25fr",
+        "name": "Nombre",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 12
+      },
+      "03h2kcd7107dp83utkdf86ooi": {
+        "id": "03h2kcd7107dp83utkdf86ooi",
+        "tableId": "03h2kcb3x69q0o96bjufy25fr",
+        "name": "IdEquipo",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kcf4d6tig43evhgw4jwfe": {
+        "id": "03h2kcf4d6tig43evhgw4jwfe",
+        "tableId": "03h2kcb3x69q0o96bjufy25fr",
+        "name": "FechaFun",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2kcgtr6x2keca1omo6xbzz": {
+        "id": "03h2kcgtr6x2keca1omo6xbzz",
+        "tableId": "03h2kcb3x69q0o96bjufy25fr",
+        "name": "Estadio",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kcn8c9dlsbl20slleovz5": {
+        "id": "03h2kcn8c9dlsbl20slleovz5",
+        "tableId": "03h2kcm5umdw85f3ba6mxcsl0",
+        "name": "IdParticipacion",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kcp1ekdm9ue3bamb5qtzx": {
+        "id": "03h2kcp1ekdm9ue3bamb5qtzx",
+        "tableId": "03h2kcm5umdw85f3ba6mxcsl0",
+        "name": "IdEquipo",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kcpf3bxr3f187exe4efty": {
+        "id": "03h2kcpf3bxr3f187exe4efty",
+        "tableId": "03h2kcm5umdw85f3ba6mxcsl0",
+        "name": "IdTorneo",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kd9qnv6hn8dyuscty1wde": {
+        "id": "03h2kd9qnv6hn8dyuscty1wde",
+        "tableId": "03h2kcm5umdw85f3ba6mxcsl0",
+        "name": "PosicionFinal",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 0
+      },
+      "03h2kddltjtfy1dplfbrdgw24": {
+        "id": "03h2kddltjtfy1dplfbrdgw24",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "IdJugador",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kdewuhge92kmjfku7x6us": {
+        "id": "03h2kdewuhge92kmjfku7x6us",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "DNI",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 12
+      },
+      "03h2kdg3tac9hxpcjwy1hyctf": {
+        "id": "03h2kdg3tac9hxpcjwy1hyctf",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "Nombre",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kdi1fnbxdjrymfw4dg97y": {
+        "id": "03h2kdi1fnbxdjrymfw4dg97y",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "Apellido",
+        "comment": "",
+        "dataType": "varchar(75)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kdjvftxhw32i18u4v6zvu": {
+        "id": "03h2kdjvftxhw32i18u4v6zvu",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "FechaNacimiento",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2kdleo23nyysksewdp74a0": {
+        "id": "03h2kdleo23nyysksewdp74a0",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "Posicion",
+        "comment": "check(Posicion IN('Portero','Mediocampista','Delantero'))",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kdwqaq312ec3p0hnilwr9": {
+        "id": "03h2kdwqaq312ec3p0hnilwr9",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "NrCamiseta",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 12
+      },
+      "03h2ke9ttxcsw8wfu0voxyo5p": {
+        "id": "03h2ke9ttxcsw8wfu0voxyo5p",
+        "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+        "name": "IdEquipo",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 12
+      },
+      "03h2kefi9yws3jxh45ooma7vh": {
+        "id": "03h2kefi9yws3jxh45ooma7vh",
+        "tableId": "03h2keep7dishqcmjp5naj593",
+        "name": "IdArbitro",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kehzv4g9xpi0c13dp8z4s": {
+        "id": "03h2kehzv4g9xpi0c13dp8z4s",
+        "tableId": "03h2keep7dishqcmjp5naj593",
+        "name": "DNI",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 12
+      },
+      "03h2keka8ohwh83zc2b52xwed": {
+        "id": "03h2keka8ohwh83zc2b52xwed",
+        "tableId": "03h2keep7dishqcmjp5naj593",
+        "name": "Nombre",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kelp8usxr65kvrg5ubedi": {
+        "id": "03h2kelp8usxr65kvrg5ubedi",
+        "tableId": "03h2keep7dishqcmjp5naj593",
+        "name": "Apellido",
+        "comment": "",
+        "dataType": "varchar(75)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kemxfer7va0libhlqn3gh": {
+        "id": "03h2kemxfer7va0libhlqn3gh",
+        "tableId": "03h2keep7dishqcmjp5naj593",
+        "name": "Categoria",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2key30ei4zzk1f0az63fuw": {
+        "id": "03h2key30ei4zzk1f0az63fuw",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "Fecha",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2kez0ta0nef732ghc7hsx2": {
+        "id": "03h2kez0ta0nef732ghc7hsx2",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "Hora",
+        "comment": "",
+        "dataType": "datetime",
+        "default": "",
+        "options": 8
+      },
+      "03h2kf4tcnwye1abm5q6b5ueq": {
+        "id": "03h2kf4tcnwye1abm5q6b5ueq",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "IdPartido",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kf75zby1j5uku9a92czym": {
+        "id": "03h2kf75zby1j5uku9a92czym",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "IdTorneo",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kfo8dfpnhpyzlahio38h4": {
+        "id": "03h2kfo8dfpnhpyzlahio38h4",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "EquipoL",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kfr2xj8ul0d8rr3sq5ppa": {
+        "id": "03h2kfr2xj8ul0d8rr3sq5ppa",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "EquipoV",
+        "comment": "check(EquipoL<>EquipoV)",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kfyncuiwiwqh5xgirpzis": {
+        "id": "03h2kfyncuiwiwqh5xgirpzis",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "IdArbitro",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kgo4qmqwruzh9yw3m9vfw": {
+        "id": "03h2kgo4qmqwruzh9yw3m9vfw",
+        "tableId": "03h2kex5rknq42irj8lpz08oh",
+        "name": "Estado",
+        "comment": "check(Estado IN('Programado','Jugado','Suspendido'))",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kiyghstoejdf3q3cb523w": {
+        "id": "03h2kiyghstoejdf3q3cb523w",
+        "tableId": "03h2kirck49il316xjkr6gs2k",
+        "name": "IdGol",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kizt6a0gdcdlfl2u8hvrk": {
+        "id": "03h2kizt6a0gdcdlfl2u8hvrk",
+        "tableId": "03h2kirck49il316xjkr6gs2k",
+        "name": "Minuto",
+        "comment": "check(Minuto>0 and Minuto < 121)",
+        "dataType": "datetime",
+        "default": "",
+        "options": 8
+      },
+      "03h2kjbsqzcmxmge1xh0rncjx": {
+        "id": "03h2kjbsqzcmxmge1xh0rncjx",
+        "tableId": "03h2kirck49il316xjkr6gs2k",
+        "name": "Tipo",
+        "comment": "check(Tipo IN ('Penal','Autogol'))",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kjguupipzyignf81sbs7w": {
+        "id": "03h2kjguupipzyignf81sbs7w",
+        "tableId": "03h2kirck49il316xjkr6gs2k",
+        "name": "IdJugador",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kjhgfj59nrmq3xnvr9b8z": {
+        "id": "03h2kjhgfj59nrmq3xnvr9b8z",
+        "tableId": "03h2kirck49il316xjkr6gs2k",
+        "name": "IdPartido",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kjj790xj6tjrjne4pd8kw": {
+        "id": "03h2kjj790xj6tjrjne4pd8kw",
+        "tableId": "03h2kjii52d9j5oyjdyx2phh5",
+        "name": "Tipo",
+        "comment": "check(Tipo IN ('Amarilla','Rojo'))",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2kjl0qixvrvxt5vihvs3ya": {
+        "id": "03h2kjl0qixvrvxt5vihvs3ya",
+        "tableId": "03h2kjii52d9j5oyjdyx2phh5",
+        "name": "Minuto",
+        "comment": "check(Minuto>0 and Minuto < 121)",
+        "dataType": "datetime",
+        "default": "",
+        "options": 8
+      },
+      "03h2kjrhk3nup10132pg85ynb": {
+        "id": "03h2kjrhk3nup10132pg85ynb",
+        "tableId": "03h2kjii52d9j5oyjdyx2phh5",
+        "name": "IdTarjeta",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2kjtjeik4z6ki2jmpo78a1": {
+        "id": "03h2kjtjeik4z6ki2jmpo78a1",
+        "tableId": "03h2kjii52d9j5oyjdyx2phh5",
+        "name": "IdPartido",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2kjx1yxchzs8vfsecb0foj": {
+        "id": "03h2kjx1yxchzs8vfsecb0foj",
+        "tableId": "03h2kjii52d9j5oyjdyx2phh5",
+        "name": "IdJugador",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "03h2kcp1epyzceec7wtuylu4c": {
+        "id": "03h2kcp1epyzceec7wtuylu4c",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kcb3x69q0o96bjufy25fr",
+          "columnIds": [
+            "03h2kcd7107dp83utkdf86ooi"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kcm5umdw85f3ba6mxcsl0",
+          "columnIds": [
+            "03h2kcp1ekdm9ue3bamb5qtzx"
+          ]
+        }
+      },
+      "03h2kcpf3bxr3f187ezt93l5m": {
+        "id": "03h2kcpf3bxr3f187ezt93l5m",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kbl30zzne342qx3ewspcn",
+          "columnIds": [
+            "03h2kbm74ik9xobgup7jog093"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kcm5umdw85f3ba6mxcsl0",
+          "columnIds": [
+            "03h2kcpf3bxr3f187exe4efty"
+          ]
+        }
+      },
+      "03h2ke9ttxcsw8wfu0xhae077": {
+        "id": "03h2ke9ttxcsw8wfu0xhae077",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kcb3x69q0o96bjufy25fr",
+          "columnIds": [
+            "03h2kcd7107dp83utkdf86ooi"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+          "columnIds": [
+            "03h2ke9ttxcsw8wfu0voxyo5p"
+          ]
+        }
+      },
+      "03h2kf75zby1j5uku9dd6cgpw": {
+        "id": "03h2kf75zby1j5uku9dd6cgpw",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kbl30zzne342qx3ewspcn",
+          "columnIds": [
+            "03h2kbm74ik9xobgup7jog093"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kex5rknq42irj8lpz08oh",
+          "columnIds": [
+            "03h2kf75zby1j5uku9a92czym"
+          ]
+        }
+      },
+      "03h2kfynczzipx71rfomrce8q": {
+        "id": "03h2kfynczzipx71rfomrce8q",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2keep7dishqcmjp5naj593",
+          "columnIds": [
+            "03h2kefi9yws3jxh45ooma7vh"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kex5rknq42irj8lpz08oh",
+          "columnIds": [
+            "03h2kfyncuiwiwqh5xgirpzis"
+          ]
+        }
+      },
+      "03h2kjguupipzyignfayp3a62": {
+        "id": "03h2kjguupipzyignfayp3a62",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+          "columnIds": [
+            "03h2kddltjtfy1dplfbrdgw24"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kirck49il316xjkr6gs2k",
+          "columnIds": [
+            "03h2kjguupipzyignf81sbs7w"
+          ]
+        }
+      },
+      "03h2kjhgfj59nrmq3xq7qwjkb": {
+        "id": "03h2kjhgfj59nrmq3xq7qwjkb",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kex5rknq42irj8lpz08oh",
+          "columnIds": [
+            "03h2kf4tcnwye1abm5q6b5ueq"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kirck49il316xjkr6gs2k",
+          "columnIds": [
+            "03h2kjhgfj59nrmq3xnvr9b8z"
+          ]
+        }
+      },
+      "03h2kjtjeik4z6ki2jot5nebh": {
+        "id": "03h2kjtjeik4z6ki2jot5nebh",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kex5rknq42irj8lpz08oh",
+          "columnIds": [
+            "03h2kf4tcnwye1abm5q6b5ueq"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kjii52d9j5oyjdyx2phh5",
+          "columnIds": [
+            "03h2kjtjeik4z6ki2jmpo78a1"
+          ]
+        }
+      },
+      "03h2kjx1yxchzs8vfsgcacxso": {
+        "id": "03h2kjx1yxchzs8vfsgcacxso",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2kdc1vt05ufgwsexn3ypsi",
+          "columnIds": [
+            "03h2kddltjtfy1dplfbrdgw24"
+          ]
+        },
+        "end": {
+          "tableId": "03h2kjii52d9j5oyjdyx2phh5",
+          "columnIds": [
+            "03h2kjx1yxchzs8vfsecb0foj"
+          ]
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}

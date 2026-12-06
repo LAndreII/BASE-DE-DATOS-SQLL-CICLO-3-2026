@@ -1,0 +1,747 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 511,
+    "database": 2,
+    "databaseName": "FarmaSalud",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03h2jzz0v2j2f77sdmfwxv2pn",
+      "03h2k19r53jcc6xg65uhigosj",
+      "03h2k1vnsp3b8snmys2qohpjv",
+      "03h2k2hqf8mdg249ntetzc1vx",
+      "03h2k310nr7ommnwzbku70y4n",
+      "03h2k3rsqgzzv6bo78vo87cyh",
+      "03h2k436154ajdmxbploaorl3",
+      "03h2k7cfewlof8hn3ylol1rl0",
+      "03h2k9kmc4b0a5arm0yryon2a"
+    ],
+    "relationshipIds": [
+      "03h2k1n800896ky4wpkawcvhp",
+      "03h2k2wnofydnaxmejpsdquqn",
+      "03h2k3h42g8xgmoh3n25mowux",
+      "03h2k4rhpzuw1o5eqz1y6lqmr",
+      "03h2k7oq5dzmim5k2grlaij9e",
+      "03h2k7r4edzag5rucx5k5fdey",
+      "03h2k9uy5gcli3ckkx1uombwp",
+      "03h2k9ve7w3oobcm6ylxm1cbr"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "03h2jzz0v2j2f77sdmfwxv2pn": {
+        "id": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "Medicamento",
+        "comment": "",
+        "columnIds": [
+          "03h2k0hl53egm5ga84mxg1sqp",
+          "03h2k1n7zur67lql4ng0x8z0v",
+          "03h2k0lu2kvn77g7yx5viu0d1",
+          "03h2k0u5rbsm7xf3j5au1bv4k",
+          "03h2k0vlq4vebkeakg1fm8os0",
+          "03h2k0xh6f3z1ieo1p2lbwq9u",
+          "03h2k130kxudp3th3qjnu9qe1"
+        ],
+        "ui": {
+          "x": 76.09195,
+          "y": -368.5,
+          "color": ""
+        }
+      },
+      "03h2k19r53jcc6xg65uhigosj": {
+        "id": "03h2k19r53jcc6xg65uhigosj",
+        "name": "Categoria",
+        "comment": "",
+        "columnIds": [
+          "03h2k1b1wb7dybtjj4yh6d1if",
+          "03h2k1djxvbcijjiylem65gyr"
+        ],
+        "ui": {
+          "x": -521.90805,
+          "y": -205.5,
+          "color": ""
+        }
+      },
+      "03h2k1vnsp3b8snmys2qohpjv": {
+        "id": "03h2k1vnsp3b8snmys2qohpjv",
+        "name": "Proveedores",
+        "comment": "",
+        "columnIds": [
+          "03h2k210nbjupxmtk4okfhovx",
+          "03h2k1wbx42i0jnpph0jlryns",
+          "03h2k1xrg9zjldl7ds0780801",
+          "03h2k1zhzqyggo7p0n4o5afh3"
+        ],
+        "ui": {
+          "x": 960.592,
+          "y": 37,
+          "color": ""
+        }
+      },
+      "03h2k2hqf8mdg249ntetzc1vx": {
+        "id": "03h2k2hqf8mdg249ntetzc1vx",
+        "name": "Compras",
+        "comment": "",
+        "columnIds": [
+          "03h2k2id3urz71kogfdwkycas",
+          "03h2k2wnofydnaxmejnb2lcsl",
+          "03h2k2jxww5i35u2lpr9o33bk",
+          "03h2k2llgyx81iiwte232bfvq"
+        ],
+        "ui": {
+          "x": 1210.111,
+          "y": -386.7532,
+          "color": ""
+        }
+      },
+      "03h2k310nr7ommnwzbku70y4n": {
+        "id": "03h2k310nr7ommnwzbku70y4n",
+        "name": "Lote",
+        "comment": "",
+        "columnIds": [
+          "03h2k31v21q9en685cpfy3rgw",
+          "03h2k3h42g8xgmoh3mztt7ibe",
+          "03h2k32okwbbvpcisj3xeg8qu",
+          "03h2k3dg16bvynrarz5iyvpav"
+        ],
+        "ui": {
+          "x": 78.4113,
+          "y": -608.3206,
+          "color": ""
+        }
+      },
+      "03h2k3rsqgzzv6bo78vo87cyh": {
+        "id": "03h2k3rsqgzzv6bo78vo87cyh",
+        "name": "Cajero",
+        "comment": "",
+        "columnIds": [
+          "03h2k3spccxiev61nprxcyg1x",
+          "03h2k3ukk4wwnyt1rlg86z2dw",
+          "03h2k3wyii8guuj54k0ta283g",
+          "03h2k3z0lqbvzoa34emsbdb40"
+        ],
+        "ui": {
+          "x": 58.6237,
+          "y": -1029.0825,
+          "color": ""
+        }
+      },
+      "03h2k436154ajdmxbploaorl3": {
+        "id": "03h2k436154ajdmxbploaorl3",
+        "name": "Venta",
+        "comment": "",
+        "columnIds": [
+          "03h2k43y9noc886h862us99rm",
+          "03h2k4rhpzuw1o5eqz0sk8yl5",
+          "03h2k44wfwhahphm7v6a9k0eg",
+          "03h2k48oycgnm64zgpesu9iso",
+          "03h2k4bdsm89y7ez749zv1gku",
+          "03h2k4cyake9tngxs9mgep9z2",
+          "03h2k4z26iu1q16s0e0cb3lyu",
+          "03h2k51bewuqa134cbvet6wld"
+        ],
+        "ui": {
+          "x": 637.1679,
+          "y": -1066.9557,
+          "color": ""
+        }
+      },
+      "03h2k7cfewlof8hn3ylol1rl0": {
+        "id": "03h2k7cfewlof8hn3ylol1rl0",
+        "name": "Detalle",
+        "comment": "",
+        "columnIds": [
+          "03h2k7d5wjhnj5a863dixk1sk",
+          "03h2k7oq5dzmim5k2gp6ecq8u",
+          "03h2k7r4edzag5rucx3pdo629",
+          "03h2k7eesb4jqod67rnxi7ogl",
+          "03h2k7g4dr27ko764shui69oy"
+        ],
+        "ui": {
+          "x": 650.255,
+          "y": -726.3948,
+          "color": ""
+        }
+      },
+      "03h2k9kmc4b0a5arm0yryon2a": {
+        "id": "03h2k9kmc4b0a5arm0yryon2a",
+        "name": "MedicamentoCompra",
+        "comment": "",
+        "columnIds": [
+          "03h2k9uy5gcli3ckkx05xqna6",
+          "03h2k9mejqszte5p8rit1yj2x",
+          "03h2k9ve7w3oobcm6yklnzjua",
+          "03h2k9nsqwnscozmohx4cbnkk",
+          "03h2k9qvzx1cjabjql34k7fod"
+        ],
+        "ui": {
+          "x": 661.6471,
+          "y": -356.7745,
+          "color": ""
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h2k0hl53egm5ga84mxg1sqp": {
+        "id": "03h2k0hl53egm5ga84mxg1sqp",
+        "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "IdMedicamento",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k0lu2kvn77g7yx5viu0d1": {
+        "id": "03h2k0lu2kvn77g7yx5viu0d1",
+        "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "CodigoBarra",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 12
+      },
+      "03h2k0u5rbsm7xf3j5au1bv4k": {
+        "id": "03h2k0u5rbsm7xf3j5au1bv4k",
+        "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "Nombre",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k0vlq4vebkeakg1fm8os0": {
+        "id": "03h2k0vlq4vebkeakg1fm8os0",
+        "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "Principio",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k0xh6f3z1ieo1p2lbwq9u": {
+        "id": "03h2k0xh6f3z1ieo1p2lbwq9u",
+        "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "Precio",
+        "comment": "",
+        "dataType": "decimal(8,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k130kxudp3th3qjnu9qe1": {
+        "id": "03h2k130kxudp3th3qjnu9qe1",
+        "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "Receta",
+        "comment": "",
+        "dataType": "varchar(15)",
+        "default": "",
+        "options": 0
+      },
+      "03h2k1n7zur67lql4ng0x8z0v": {
+        "id": "03h2k1n7zur67lql4ng0x8z0v",
+        "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+        "name": "IdCategoria",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k1b1wb7dybtjj4yh6d1if": {
+        "id": "03h2k1b1wb7dybtjj4yh6d1if",
+        "tableId": "03h2k19r53jcc6xg65uhigosj",
+        "name": "IdCategoria",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k1djxvbcijjiylem65gyr": {
+        "id": "03h2k1djxvbcijjiylem65gyr",
+        "tableId": "03h2k19r53jcc6xg65uhigosj",
+        "name": "Tipo",
+        "comment": "",
+        "dataType": "varchar(75)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k1wbx42i0jnpph0jlryns": {
+        "id": "03h2k1wbx42i0jnpph0jlryns",
+        "tableId": "03h2k1vnsp3b8snmys2qohpjv",
+        "name": "RUC",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 12
+      },
+      "03h2k1xrg9zjldl7ds0780801": {
+        "id": "03h2k1xrg9zjldl7ds0780801",
+        "tableId": "03h2k1vnsp3b8snmys2qohpjv",
+        "name": "RazonSocial",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k1zhzqyggo7p0n4o5afh3": {
+        "id": "03h2k1zhzqyggo7p0n4o5afh3",
+        "tableId": "03h2k1vnsp3b8snmys2qohpjv",
+        "name": "Telefono",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k210nbjupxmtk4okfhovx": {
+        "id": "03h2k210nbjupxmtk4okfhovx",
+        "tableId": "03h2k1vnsp3b8snmys2qohpjv",
+        "name": "IdProveedores",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k2id3urz71kogfdwkycas": {
+        "id": "03h2k2id3urz71kogfdwkycas",
+        "tableId": "03h2k2hqf8mdg249ntetzc1vx",
+        "name": "IdCompras",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k2jxww5i35u2lpr9o33bk": {
+        "id": "03h2k2jxww5i35u2lpr9o33bk",
+        "tableId": "03h2k2hqf8mdg249ntetzc1vx",
+        "name": "Fecha",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2k2llgyx81iiwte232bfvq": {
+        "id": "03h2k2llgyx81iiwte232bfvq",
+        "tableId": "03h2k2hqf8mdg249ntetzc1vx",
+        "name": "Estado",
+        "comment": "check(Estado IN ('Solicitada','Recibida','Anulada'))",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k2wnofydnaxmejnb2lcsl": {
+        "id": "03h2k2wnofydnaxmejnb2lcsl",
+        "tableId": "03h2k2hqf8mdg249ntetzc1vx",
+        "name": "IdProveedores",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k31v21q9en685cpfy3rgw": {
+        "id": "03h2k31v21q9en685cpfy3rgw",
+        "tableId": "03h2k310nr7ommnwzbku70y4n",
+        "name": "IdLote",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k32okwbbvpcisj3xeg8qu": {
+        "id": "03h2k32okwbbvpcisj3xeg8qu",
+        "tableId": "03h2k310nr7ommnwzbku70y4n",
+        "name": "FechaVen",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2k3dg16bvynrarz5iyvpav": {
+        "id": "03h2k3dg16bvynrarz5iyvpav",
+        "tableId": "03h2k310nr7ommnwzbku70y4n",
+        "name": "CantidadDis",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k3h42g8xgmoh3mztt7ibe": {
+        "id": "03h2k3h42g8xgmoh3mztt7ibe",
+        "tableId": "03h2k310nr7ommnwzbku70y4n",
+        "name": "IdMedicamento",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k3spccxiev61nprxcyg1x": {
+        "id": "03h2k3spccxiev61nprxcyg1x",
+        "tableId": "03h2k3rsqgzzv6bo78vo87cyh",
+        "name": "IdCajero",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k3ukk4wwnyt1rlg86z2dw": {
+        "id": "03h2k3ukk4wwnyt1rlg86z2dw",
+        "tableId": "03h2k3rsqgzzv6bo78vo87cyh",
+        "name": "DNI",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 12
+      },
+      "03h2k3wyii8guuj54k0ta283g": {
+        "id": "03h2k3wyii8guuj54k0ta283g",
+        "tableId": "03h2k3rsqgzzv6bo78vo87cyh",
+        "name": "Nombre",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k3z0lqbvzoa34emsbdb40": {
+        "id": "03h2k3z0lqbvzoa34emsbdb40",
+        "tableId": "03h2k3rsqgzzv6bo78vo87cyh",
+        "name": "Apellido",
+        "comment": "",
+        "dataType": "varchar(75)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k43y9noc886h862us99rm": {
+        "id": "03h2k43y9noc886h862us99rm",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "IdVenta",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k44wfwhahphm7v6a9k0eg": {
+        "id": "03h2k44wfwhahphm7v6a9k0eg",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "Cliente",
+        "comment": "",
+        "dataType": "varchar(50)",
+        "default": "",
+        "options": 0
+      },
+      "03h2k48oycgnm64zgpesu9iso": {
+        "id": "03h2k48oycgnm64zgpesu9iso",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "FechaVenta",
+        "comment": "",
+        "dataType": "date",
+        "default": "",
+        "options": 8
+      },
+      "03h2k4bdsm89y7ez749zv1gku": {
+        "id": "03h2k4bdsm89y7ez749zv1gku",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "MetodoPago",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k4cyake9tngxs9mgep9z2": {
+        "id": "03h2k4cyake9tngxs9mgep9z2",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "CostoTotal",
+        "comment": "",
+        "dataType": "decimal(15,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k4rhpzuw1o5eqz0sk8yl5": {
+        "id": "03h2k4rhpzuw1o5eqz0sk8yl5",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "IdCajero",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k4z26iu1q16s0e0cb3lyu": {
+        "id": "03h2k4z26iu1q16s0e0cb3lyu",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "NrColegiatura",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 0
+      },
+      "03h2k51bewuqa134cbvet6wld": {
+        "id": "03h2k51bewuqa134cbvet6wld",
+        "tableId": "03h2k436154ajdmxbploaorl3",
+        "name": "NrReceta",
+        "comment": "",
+        "dataType": "varchar(25)",
+        "default": "",
+        "options": 0
+      },
+      "03h2k7d5wjhnj5a863dixk1sk": {
+        "id": "03h2k7d5wjhnj5a863dixk1sk",
+        "tableId": "03h2k7cfewlof8hn3ylol1rl0",
+        "name": "IdDetalle",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k7eesb4jqod67rnxi7ogl": {
+        "id": "03h2k7eesb4jqod67rnxi7ogl",
+        "tableId": "03h2k7cfewlof8hn3ylol1rl0",
+        "name": "Cantidad",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k7g4dr27ko764shui69oy": {
+        "id": "03h2k7g4dr27ko764shui69oy",
+        "tableId": "03h2k7cfewlof8hn3ylol1rl0",
+        "name": "PrecioCobrado",
+        "comment": "",
+        "dataType": "decimal(15,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k7oq5dzmim5k2gp6ecq8u": {
+        "id": "03h2k7oq5dzmim5k2gp6ecq8u",
+        "tableId": "03h2k7cfewlof8hn3ylol1rl0",
+        "name": "IdLote",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k7r4edzag5rucx3pdo629": {
+        "id": "03h2k7r4edzag5rucx3pdo629",
+        "tableId": "03h2k7cfewlof8hn3ylol1rl0",
+        "name": "IdVenta",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k9mejqszte5p8rit1yj2x": {
+        "id": "03h2k9mejqszte5p8rit1yj2x",
+        "tableId": "03h2k9kmc4b0a5arm0yryon2a",
+        "name": "IdMC",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 11
+      },
+      "03h2k9nsqwnscozmohx4cbnkk": {
+        "id": "03h2k9nsqwnscozmohx4cbnkk",
+        "tableId": "03h2k9kmc4b0a5arm0yryon2a",
+        "name": "Cantidad",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k9qvzx1cjabjql34k7fod": {
+        "id": "03h2k9qvzx1cjabjql34k7fod",
+        "tableId": "03h2k9kmc4b0a5arm0yryon2a",
+        "name": "CostoUni",
+        "comment": "",
+        "dataType": "decimal(10,2)",
+        "default": "",
+        "options": 8
+      },
+      "03h2k9uy5gcli3ckkx05xqna6": {
+        "id": "03h2k9uy5gcli3ckkx05xqna6",
+        "tableId": "03h2k9kmc4b0a5arm0yryon2a",
+        "name": "IdMedicamento",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      },
+      "03h2k9ve7w3oobcm6yklnzjua": {
+        "id": "03h2k9ve7w3oobcm6yklnzjua",
+        "tableId": "03h2k9kmc4b0a5arm0yryon2a",
+        "name": "IdCompras",
+        "comment": "",
+        "dataType": "int",
+        "default": "",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "03h2k1n800896ky4wpkawcvhp": {
+        "id": "03h2k1n800896ky4wpkawcvhp",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2k19r53jcc6xg65uhigosj",
+          "columnIds": [
+            "03h2k1b1wb7dybtjj4yh6d1if"
+          ]
+        },
+        "end": {
+          "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+          "columnIds": [
+            "03h2k1n7zur67lql4ng0x8z0v"
+          ]
+        }
+      },
+      "03h2k2wnofydnaxmejpsdquqn": {
+        "id": "03h2k2wnofydnaxmejpsdquqn",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2k1vnsp3b8snmys2qohpjv",
+          "columnIds": [
+            "03h2k210nbjupxmtk4okfhovx"
+          ]
+        },
+        "end": {
+          "tableId": "03h2k2hqf8mdg249ntetzc1vx",
+          "columnIds": [
+            "03h2k2wnofydnaxmejnb2lcsl"
+          ]
+        }
+      },
+      "03h2k3h42g8xgmoh3n25mowux": {
+        "id": "03h2k3h42g8xgmoh3n25mowux",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+          "columnIds": [
+            "03h2k0hl53egm5ga84mxg1sqp"
+          ]
+        },
+        "end": {
+          "tableId": "03h2k310nr7ommnwzbku70y4n",
+          "columnIds": [
+            "03h2k3h42g8xgmoh3mztt7ibe"
+          ]
+        }
+      },
+      "03h2k4rhpzuw1o5eqz1y6lqmr": {
+        "id": "03h2k4rhpzuw1o5eqz1y6lqmr",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2k3rsqgzzv6bo78vo87cyh",
+          "columnIds": [
+            "03h2k3spccxiev61nprxcyg1x"
+          ]
+        },
+        "end": {
+          "tableId": "03h2k436154ajdmxbploaorl3",
+          "columnIds": [
+            "03h2k4rhpzuw1o5eqz0sk8yl5"
+          ]
+        }
+      },
+      "03h2k7oq5dzmim5k2grlaij9e": {
+        "id": "03h2k7oq5dzmim5k2grlaij9e",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2k310nr7ommnwzbku70y4n",
+          "columnIds": [
+            "03h2k31v21q9en685cpfy3rgw"
+          ]
+        },
+        "end": {
+          "tableId": "03h2k7cfewlof8hn3ylol1rl0",
+          "columnIds": [
+            "03h2k7oq5dzmim5k2gp6ecq8u"
+          ]
+        }
+      },
+      "03h2k7r4edzag5rucx5k5fdey": {
+        "id": "03h2k7r4edzag5rucx5k5fdey",
+        "relationshipType": 8,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2k436154ajdmxbploaorl3",
+          "columnIds": [
+            "03h2k43y9noc886h862us99rm"
+          ]
+        },
+        "end": {
+          "tableId": "03h2k7cfewlof8hn3ylol1rl0",
+          "columnIds": [
+            "03h2k7r4edzag5rucx3pdo629"
+          ]
+        }
+      },
+      "03h2k9uy5gcli3ckkx1uombwp": {
+        "id": "03h2k9uy5gcli3ckkx1uombwp",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2jzz0v2j2f77sdmfwxv2pn",
+          "columnIds": [
+            "03h2k0hl53egm5ga84mxg1sqp"
+          ]
+        },
+        "end": {
+          "tableId": "03h2k9kmc4b0a5arm0yryon2a",
+          "columnIds": [
+            "03h2k9uy5gcli3ckkx05xqna6"
+          ]
+        }
+      },
+      "03h2k9ve7w3oobcm6ylxm1cbr": {
+        "id": "03h2k9ve7w3oobcm6ylxm1cbr",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h2k2hqf8mdg249ntetzc1vx",
+          "columnIds": [
+            "03h2k2id3urz71kogfdwkycas"
+          ]
+        },
+        "end": {
+          "tableId": "03h2k9kmc4b0a5arm0yryon2a",
+          "columnIds": [
+            "03h2k9ve7w3oobcm6yklnzjua"
+          ]
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}
